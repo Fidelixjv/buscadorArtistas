@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Busca de Artistas</title>
+    <link rel="stylesheet" href="/style.css">
+  </head>
+
+  <body>
+    <div id="app">
+      <h1>Busca de Artistas</h1>
+
+      <!-- FORMULÁRIO ÚNICO -->
+      <form id="search-form">
+        <input 
+          id="search-input" 
+          type="text" 
+          placeholder="Ex: coldplay"
+        >
+
+        <!-- Filtro de gênero -->
+        <select id="genre-filter">
+          <option value="">Todos os gêneros</option>
+          <option value="Rock">Rock</option>
+          <option value="Pop">Pop</option>
+          <option value="Metal">Metal</option>
+          <option value="Hip Hop">Hip Hop</option>
+          <option value="Electronic">Electronic</option>
+        </select>
+
+        <button type="submit">Buscar</button>
+      </form>
+
+      <!-- Caixa de mensagens -->
+      <p id="message"></p>
+
+      <!-- Resultados -->
+      <section id="results"></section>
+    </div>
+
+    <div id="pagination"></div>
+    <button id="theme-toggle">🌙 Modo escuro</button>
+
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
